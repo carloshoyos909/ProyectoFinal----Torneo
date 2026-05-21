@@ -1,0 +1,14 @@
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\bin\Debug\net8.0\TorneoDeportivo.exe
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\bin\Debug\net8.0\TorneoDeportivo.deps.json
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\bin\Debug\net8.0\TorneoDeportivo.runtimeconfig.json
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\bin\Debug\net8.0\TorneoDeportivo.dll
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\bin\Debug\net8.0\TorneoDeportivo.pdb
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.AssemblyInfoInputs.cache
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.AssemblyInfo.cs
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.csproj.CoreCompileInputs.cache
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.dll
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\refint\TorneoDeportivo.dll
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.pdb
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\TorneoDeportivo.genruntimeconfig.cache
+c:\Users\danid\OneDrive\Documentos\Semestre 8 con enfasis\paradigma de la programación\Proyecto - Final\TorneoDeportivo\obj\Debug\net8.0\ref\TorneoDeportivo.dll
